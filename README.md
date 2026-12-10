@@ -7,7 +7,6 @@
 📫 [Email](mailto:your.email@example.com)
 
 ---
+![GitHub Stats](https://github-stats-extended.vercel.app/api?username=degiuo&show_icons=true&hide_title=true&hide_border=true)
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=degiuo&show_icons=true&hide_title=true&hide_border=true)
-
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=degiuo&layout=compact&hide_title=true&hide_border=true)
+![Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=degiuo&layout=compact&hide_title=true&hide_border=true)
