@@ -1,11 +1,13 @@
 # 👋 Привет, я Дамир
 
-**Backend-разработчик** | Node.js · Python · Golang
+Пишу код, копаюсь в Linux и чиню то, что сломал. Backend-разработчик: Node.js, Python, Go. Люблю разбираться, как всё устроено — от сетей до серверов.
 
-Пишу REST API, работаю с базами данных и Docker. Есть опыт сисадмина — понимаю инфраструктуру изнутри.
+🐧 Linux, 🧰 железо и сети, 📚 высоконагруженные системы (пока в теории)
 
-🎯 Изучаю Golang, микросервисы и высоконагруженные системы
-💼 Открыт к удалёнке и релокации
 📫 [Email](mailto:your.email@example.com)
 
-**Стек:** JavaScript (ES6+), Python, Go (базовый) · Node.js (Express), FastAPI · PostgreSQL, SQL, MongoDB (изучаю) · Docker, Linux, Git, Bash · REST API, Swagger/OpenAPI
+---
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=degiuo&show_icons=true&hide_title=true&hide_border=true)
+
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=degiuo&layout=compact&hide_title=true&hide_border=true)
