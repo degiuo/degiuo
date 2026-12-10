@@ -1,12 +1,13 @@
-# 👋 Привет, я Дамир
+# 👋 Hi, I'm Damir
 
-Пишу код, копаюсь в Linux и чиню то, что сломал. Backend-разработчик: Node.js, Python, Go. Люблю разбираться, как всё устроено — от сетей до серверов.
+I write code, dig into Linux, and fix what I've broken. Backend developer: Node.js, Python, Go. I love figuring out how things work — from networks to servers.
 
-🐧 Linux, 🧰 железо и сети, 📚 высоконагруженные системы (пока в теории)
+🐧 Linux, 🧰 hardware & networks, 📚 high-load systems (theoretically for now)
 
 📫 [Email](mailto:your.email@example.com)
 
 ---
+
 ![GitHub Stats](https://github-stats-extended.vercel.app/api?username=degiuo&show_icons=true&hide_title=true&hide_border=true)
 
 ![Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=degiuo&layout=compact&hide_title=true&hide_border=true)
